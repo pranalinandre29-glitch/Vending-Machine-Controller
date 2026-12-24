@@ -1,11 +1,16 @@
 # Simulation Results
 
-## Testbench
-`tb_vending_machine_controller.v`
+## 1. Simulation Overview
 
-## Test Scenarios
+- **Design:** Vending Machine Controller
+- **Language:** Verilog HDL
+- **Testbench:** Self-Checking Testbench
+- **Product Price:** ₹15
+- **Coin Inputs:** ₹5 and ₹10
 
-| Test Case | Expected Output |
+## 2. Test Scenarios
+
+| Test Case | Expected Result |
 |---|---|
 | ₹5 + ₹10 | Dispense |
 | ₹10 + ₹5 | Dispense |
@@ -16,12 +21,19 @@
 | Invalid input (11) | No dispense |
 | Reset operation | Balance cleared |
 
-## Simulation Status
+## 3. Simulation Summary
 
-**Status:** Pending Simulation
+- **Total Checks:** To be updated
+- **Errors:** To be updated
+- **Simulation Status:** Pending Verification
 
-**Total Tests:** To be updated
+## 4. Waveform
 
-**Errors:** To be updated
+### Simulation Waveform
 
-**Simulator:** ModelSim / QuestaSim
+![Vending Machine Simulation Waveform](waveform.png)
+
+## 5. Simulation Files
+
+- `waveform.png` – Simulation waveform screenshot
+- `vmc.vcd` – Value Change Dump waveform file
