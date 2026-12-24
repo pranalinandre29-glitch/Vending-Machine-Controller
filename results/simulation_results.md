@@ -27,13 +27,6 @@
 - **Errors:** To be updated
 - **Simulation Status:** Pending Verification
 
-## 4. Waveform
+## 4. Verification
 
-### Simulation Waveform
-
-![Vending Machine Simulation Waveform](waveform.png)
-
-## 5. Simulation Files
-
-- `waveform.png` – Simulation waveform screenshot
-- `vmc.vcd` – Value Change Dump waveform file
+The self-checking testbench verifies coin combinations, dispensing output, invalid inputs, and reset functionality.
